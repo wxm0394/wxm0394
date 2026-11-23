@@ -15,6 +15,7 @@ freebies/  tools/  finance/  dev/  indie-games/  warband-mods/
 ### `freebies/monitor`
 | repo | type | description |
 |---|---|---|
+| [WoolRadar](https://github.com/wxm0394/WoolRadar) | own | WoolRadar freebie radar (TypeScript) |
 | [freebie-radar](https://github.com/wxm0394/freebie-radar) | fork | Freebie aggregator with AI filtering and Telegram push |
 | [PerkRadar](https://github.com/wxm0394/PerkRadar) | fork | Self-hosted deals aggregator |
 | [free-llm-intel](https://github.com/wxm0394/free-llm-intel) | fork | Daily AI-vendor news RSS and free-tier tracker |
@@ -43,6 +44,10 @@ freebies/  tools/  finance/  dev/  indie-games/  warband-mods/
 | [LibreTranslate](https://github.com/wxm0394/LibreTranslate) | fork | Self-hosted machine translation API |
 | [translate-book](https://github.com/wxm0394/translate-book) | fork | Agent skill: translate whole books with parallel subagents |
 | [wenyi](https://github.com/wxm0394/wenyi) | fork | Literature translation |
+| [heretic](https://github.com/wxm0394/heretic) | fork | Training-free language model modification: remove censorship, reduce sycophancy |
+| [plugins](https://github.com/wxm0394/plugins) | fork | Cursor plugin specification and official plugins |
+| [fast-anything](https://github.com/wxm0394/fast-anything) | fork | Profile slow Python / Node / Ruby code and port the hot functions with a coding agent |
+| [agent-deploy-memory-muse](https://github.com/wxm0394/agent-deploy-memory-muse) | fork | Agent memory notes on deploying encrypted nodes without a card (no keys) |
 
 ### `tools/security`
 | repo | type | description |
@@ -60,6 +65,9 @@ freebies/  tools/  finance/  dev/  indie-games/  warband-mods/
 | [craft-anything](https://github.com/wxm0394/craft-anything) | fork | Understand how software works, then craft your own |
 | [hysteria2](https://github.com/wxm0394/hysteria2) | fork | Hysteria2 one-click installer |
 | [fq-book](https://github.com/wxm0394/fq-book) | fork | Book on proxies, tunnels and VPN internals |
+| [robin](https://github.com/wxm0394/robin) | fork | AI-powered dark web OSINT tool |
+| [zapret](https://github.com/wxm0394/zapret) | fork | DPI bypass, multi-platform |
+| [wireguard-install](https://github.com/wxm0394/wireguard-install) | fork | WireGuard VPN server installer |
 
 ### `tools/utilities`
 | repo | type | description |
@@ -68,6 +76,7 @@ freebies/  tools/  finance/  dev/  indie-games/  warband-mods/
 | [barrier](https://github.com/wxm0394/barrier) | fork | Open-source KVM software |
 | [tailcat](https://github.com/wxm0394/tailcat) | fork | netcat over Tailscale's data plane |
 | [awesome-telegram](https://github.com/wxm0394/awesome-telegram) | fork | Curated Telegram channels, groups and bots |
+| [awesome-cloudflare-selfhosted](https://github.com/wxm0394/awesome-cloudflare-selfhosted) | fork | Open-source apps that replace SaaS, running in your own Cloudflare account |
 
 ## `[03] finance/`
 | repo | type | description |
@@ -83,6 +92,7 @@ freebies/  tools/  finance/  dev/  indie-games/  warband-mods/
 | [Switchyard-Cost](https://github.com/wxm0394/Switchyard-Cost) | own | Cost module for Switchyard |
 | [fleet-management](https://github.com/wxm0394/fleet-management) | own | Fleet management (Go) |
 | [Multi-Armed-Bandit](https://github.com/wxm0394/Multi-Armed-Bandit) | own | Multi-armed bandit experiments (Go) |
+| [AlphaTile](https://github.com/wxm0394/AlphaTile) | own | Python project |
 | [langgraph](https://github.com/wxm0394/langgraph) | fork | Build resilient agents |
 | [agentrun](https://github.com/wxm0394/agentrun) | fork | Durable execution and control plane for agents |
 | [Orbital](https://github.com/wxm0394/Orbital) | fork | Context is yours. Agents are replaceable |
@@ -116,5 +126,5 @@ freebies/  tools/  finance/  dev/  indie-games/  warband-mods/
 | [BetweenEmpires](https://github.com/wxm0394/BetweenEmpires) | fork | Reference project |
 
 ```console
-$ echo "last updated: 2026-11-17"
+$ echo "last updated: 2026-11-23"
 ```

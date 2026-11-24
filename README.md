@@ -122,6 +122,7 @@ freebies/  tools/  finance/  dev/  indie-games/  warband-mods/
 | [Carpathian-SolidnShade](https://github.com/wxm0394/Carpathian-SolidnShade) | own | Carpathian mod project |
 | [mb-wfas-linux](https://github.com/wxm0394/mb-wfas-linux) | own | Warband on Linux |
 | [warband-linux-shader-fix](https://github.com/wxm0394/warband-linux-shader-fix) | own | Linux shader fix for Warband |
+| [SnS_remake](https://github.com/wxm0394/SnS_remake) | own | Solid & Shade Remake total-conversion lab for Mount & Blade: Warband on Linux |
 | [tldmod](https://github.com/wxm0394/tldmod) | fork | The Last Days of the Third Age, Mount&Blade mod |
 | [BetweenEmpires](https://github.com/wxm0394/BetweenEmpires) | fork | Reference project |
 

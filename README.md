@@ -16,9 +16,11 @@ freebies/  tools/  finance/  dev/  indie-games/  warband-mods/
 | repo | type | description |
 |---|---|---|
 | [WoolRadar](https://github.com/wxm0394/WoolRadar) | own | WoolRadar freebie radar (TypeScript) |
+| [free-tier-probe](https://github.com/wxm0394/free-tier-probe) | own | Free-tier compute probe for Prisma Compute and Infrlo (TypeScript) |
 | [freebie-radar](https://github.com/wxm0394/freebie-radar) | fork | Freebie aggregator with AI filtering and Telegram push |
 | [PerkRadar](https://github.com/wxm0394/PerkRadar) | fork | Self-hosted deals aggregator |
 | [free-llm-intel](https://github.com/wxm0394/free-llm-intel) | fork | Daily AI-vendor news RSS and free-tier tracker |
+| [free-for-dev](https://github.com/wxm0394/free-for-dev) | fork | SaaS, PaaS and IaaS offerings with free tiers for devops and infradev |
 
 ### `freebies/gateway`
 | repo | type | description |
@@ -48,6 +50,10 @@ freebies/  tools/  finance/  dev/  indie-games/  warband-mods/
 | [plugins](https://github.com/wxm0394/plugins) | fork | Cursor plugin specification and official plugins |
 | [fast-anything](https://github.com/wxm0394/fast-anything) | fork | Profile slow Python / Node / Ruby code and port the hot functions with a coding agent |
 | [agent-deploy-memory-muse](https://github.com/wxm0394/agent-deploy-memory-muse) | fork | Agent memory notes on deploying encrypted nodes without a card (no keys) |
+| [gemini-api-cli](https://github.com/wxm0394/gemini-api-cli) | fork | Experimental CLI for the Gemini API |
+| [llm.asm](https://github.com/wxm0394/llm.asm) | fork | Qwen3-0.6B inference, bare-metal OS and Mini-GPT trainer in pure x86-64 NASM assembly |
+| [MuseLink](https://github.com/wxm0394/MuseLink) | fork | Connect Muse to authorized Windows files and sandboxed local commands via tunnels |
+| [Agent-Reach](https://github.com/wxm0394/Agent-Reach) | fork | CLI for AI agents to search and read social and video platforms with zero API fees |
 
 ### `tools/security`
 | repo | type | description |
@@ -68,6 +74,7 @@ freebies/  tools/  finance/  dev/  indie-games/  warband-mods/
 | [robin](https://github.com/wxm0394/robin) | fork | AI-powered dark web OSINT tool |
 | [zapret](https://github.com/wxm0394/zapret) | fork | DPI bypass, multi-platform |
 | [wireguard-install](https://github.com/wxm0394/wireguard-install) | fork | WireGuard VPN server installer |
+| [CloakBrowser](https://github.com/wxm0394/CloakBrowser) | fork | Stealth Chromium with source-level fingerprint patches for Playwright |
 
 ### `tools/utilities`
 | repo | type | description |
@@ -123,9 +130,10 @@ freebies/  tools/  finance/  dev/  indie-games/  warband-mods/
 | [mb-wfas-linux](https://github.com/wxm0394/mb-wfas-linux) | own | Warband on Linux |
 | [warband-linux-shader-fix](https://github.com/wxm0394/warband-linux-shader-fix) | own | Linux shader fix for Warband |
 | [SnS_remake](https://github.com/wxm0394/SnS_remake) | own | Solid & Shade Remake total-conversion lab for Mount & Blade: Warband on Linux |
+| [Floris-Dev-Suite-2.55](https://github.com/wxm0394/Floris-Dev-Suite-2.55) | own | Floris Expanded Mod Pack 2.55 development suite and Module System source (Python) |
 | [tldmod](https://github.com/wxm0394/tldmod) | fork | The Last Days of the Third Age, Mount&Blade mod |
 | [BetweenEmpires](https://github.com/wxm0394/BetweenEmpires) | fork | Reference project |
 
 ```console
-$ echo "last updated: 2026-11-23"
+$ echo "last updated: 2026-12-01"
 ```
